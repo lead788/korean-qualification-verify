@@ -1,6 +1,6 @@
 {
   "name": "korean-qualification-verify",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "자격 확인서의 진위를 본인 승인으로 확인하는 Node.js 라이브러리 | Verify the authenticity of a Korean qualification certificate with the holder's approval.",
   "keywords": [
     "korean",
