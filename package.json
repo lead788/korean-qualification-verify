@@ -1,0 +1,51 @@
+{
+  "name": "korean-qualification-verify",
+  "version": "1.0.0",
+  "description": "자격 확인서의 진위를 본인 승인으로 확인하는 Node.js 라이브러리 | Verify the authenticity of a Korean qualification certificate with the holder's approval.",
+  "keywords": [
+    "korean",
+    "korea",
+    "qualification-verify",
+    "certificate-authenticity",
+    "license-verification",
+    "자격확인서",
+    "자격증진위",
+    "진위확인",
+    "자격검증",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/data_confirm_verify?utm_source=npm&utm_medium=lib&utm_campaign=korean-qualification-verify",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-qualification-verify.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-qualification-verify/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
